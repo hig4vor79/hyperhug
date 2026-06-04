@@ -1,0 +1,566 @@
+@media screen and (max-width: 1640px) {
+  .container {
+    max-width: 100%;
+    width: 100%;
+    padding: 0 120px;
+  }
+}
+
+@media screen and (max-width: 1440px) {
+  .hero {
+    height: auto;
+  }
+
+  .hero__content {
+    grid-template-columns: 3fr 2fr;
+  }
+
+  .burger-nav {
+    margin-top: 32px;
+    gap: 32px;
+  }
+
+  .burger__inner {
+    padding: 48px;
+  }
+
+  .text-18 {
+    font-size: 16px;
+  }
+
+  .career__icon {
+    width: 64px;
+    height: 64px;
+    background: transparent;
+  }
+
+  .career__icon svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .career__icon svg path {
+    fill: #8E8E8E;
+  }
+
+  .our-game-top__list {
+    grid-template-columns: 1fr;
+  }
+
+  .career__item {
+    padding: 32px;
+  }
+}
+
+@media screen and (max-width: 1370px) {
+  .h1 {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 110%;
+  }
+
+  .h2 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 110%;
+  }
+
+  .h3 {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    line-height: 110%;
+  }
+
+  .h4 {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 110%;
+  }
+
+  .h5 {
+    font-family: var(--font-heading);
+    font-size: 14px;
+    line-height: 120%;
+  }
+
+  .text-18 {
+    font-size: 14px;
+  }
+
+  .text-16 {
+    font-size: 14px;
+    line-height: 130%;
+  }
+}
+
+@media screen and (max-width: 1220px) {
+  .container {
+    padding: 0 40px;
+  }
+
+  .burger-close {
+    width: 20px;
+  }
+
+}
+
+@media screen and (max-width: 1044px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .career-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .career__item {
+    aspect-ratio: 3 / 1;
+  }
+
+  .section-margin {
+    margin-top: 150px;
+  }
+
+  .footer-nav {
+    gap: 24px;
+  }
+
+  .header-nav {
+    display: none;
+  }
+
+  .header .lang {
+    display: none;
+  }
+
+  .burger-btn {
+    display: block;
+  }
+
+  .burger__inner {
+    width: 100%;
+  }
+
+  .burger .header-nav {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .burger .header-nav__text {
+    color: var(--white-color);
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .burger-nav .header-nav__text {
+    font-size: 18px;
+    font-weight: 400;
+  }
+
+  .burger-nav__link img {
+    width: 13px;
+  }
+
+  .burger-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding-top: 32px;
+    border-top: 1px solid var(--dark-grey-color);
+  }
+
+  .burger .header-nav {
+    margin-top: 32px;
+  }
+
+  .burger__row img {
+    display: none;
+  }
+
+  .burger__bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid var(--dark-grey-color);
+  }
+
+  .burger__row {
+    margin-top: 32px;
+  }
+
+  .hero__image img {
+    width: 100%;
+  }
+
+  .career-top__bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .h1 {
+    font-size: 32px;
+  }
+
+  .h2 {
+    font-size: 24px;
+  }
+
+  .h3 {
+    font-size: 18px;
+  }
+
+  .h4 {
+    font-size: 16px;
+  }
+
+  .h5 {
+    font-size: 10px;
+  }
+
+  .hero__inner {
+    padding: 24px;
+    border-radius: 32px;
+  }
+
+  .hero__content {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .header__inner {
+    padding: 16px 0;
+  }
+
+  .our-game-middle {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .our-game-bottom img,
+  .our-game-middle__left img,
+  .our-game-middle__right img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .our-game-middle__heading {
+    padding: 24px;
+  }
+
+  .our-game-bottom,
+  .our-game-middle__right,
+  .our-game-middle__left {
+    border-radius: 16px;
+  }
+
+  .contacts_inner,
+  .career-top,
+  .about-us-row,
+  .about-us__inner,
+  .our-game-top__list,
+  .our-game-top {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .our-game-bottom__content {
+    top: 0;
+    justify-content: start;
+    padding-top: 40px;
+    right: 25%;
+  }
+
+  .about-us-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .contacts__title {
+    margin-bottom: 24px;
+  }
+
+  .contacts__right {
+    gap: 24px;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    gap: 32px;
+    padding: 32px 24px;
+  }
+
+  .footer__item {
+    gap: 16px;
+  }
+
+  .footer-list {
+    justify-content: start;
+  }
+
+  .contacts__row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-nav .header-nav__link img {
+    translate: 0 !important;
+  }
+
+  /* .glass-green {
+    background-image: url(../images/glass-white.png);
+  } */
+
+  .career__icon {
+    width: 48px;
+    border-radius: 0;
+    height: 48px;
+  }
+
+  .gallery__item {
+    border-radius: 12px;
+  }
+
+  .gallery__item img {
+    height: auto;
+  }
+
+  .our-game-cart-3 {
+    aspect-ratio: 2 / 1;
+  }
+
+  .gallery__item.active {
+    flex: 0 0 calc(33.3% - 16px);
+  }
+
+  .gallery__row,
+  .gallery__inner {
+    gap: 16px;
+  }
+
+  .logo {
+    margin-top: 2px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .our-game-cart-1 {
+    aspect-ratio: 1;
+  }
+
+
+
+  .our-game-bottom img {
+    object-position: bottom;
+  }
+
+  .hero__inner {
+    padding: 0;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .hero__content {
+    padding: 24px;
+  }
+
+  .hero__btn {
+    flex: 1;
+  }
+
+  .hero__image {
+    height: auto;
+    margin-top: 50px;
+    overflow: hidden;
+  }
+
+  .hero__image img {
+    width: 170%;
+  }
+
+  .burger__inner {
+    padding: 24px;
+  }
+
+  .our-game-middle {
+    grid-template-columns: 1fr;
+  }
+
+  .our-game-bottom,
+  .our-game-middle__right,
+  .our-game-middle__left {
+    aspect-ratio: 1;
+  }
+
+  .our-game-bottom__content {
+    right: 0;
+    width: 100%;
+    padding: 24px;
+    padding-top: 40px;
+    justify-content: start;
+  }
+
+  .our-game-bottom__title {
+    text-align: center;
+  }
+
+
+
+  .arrow-btn {
+    width: 44px;
+    height: 44px;
+    padding: 14px;
+  }
+
+  .about-us__btns {
+    gap: 16px;
+  }
+
+  .about-us__btn {
+    flex: 1;
+  }
+
+  .about-us-row {
+    padding: 12px 0;
+    gap: 8px;
+  }
+
+  .about-us-list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-us-list__item {
+    aspect-ratio: 1;
+  }
+
+  .about-us-list__content {
+    padding: 24px;
+  }
+
+  .career__item {
+    padding: 24px;
+    aspect-ratio: 1;
+  }
+
+  .gallery__inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .gallery__item:nth-child(7),
+  .gallery__item:nth-child(8),
+  .gallery__item:nth-child(2),
+  .gallery__item:nth-child(1) {
+    flex: 46%;
+    border-radius: 12px;
+  }
+
+  .gallery__item:nth-child(4),
+  .gallery__item:nth-child(5) {
+    flex: 100%;
+    border-radius: 24px;
+  }
+
+  .gallery__item:nth-child(3),
+  .gallery__item:nth-child(6) {
+    display: none;
+  }
+
+  .gallery__item {
+    overflow: hidden;
+  }
+
+  .contacts_inner {
+    gap: 48px;
+  }
+
+  .contacts__title img {
+    width: 24px;
+  }
+
+  .career__icon {
+    width: 48px;
+  }
+
+  .footer__logo {
+    width: 175px;
+  }
+
+  .footer-nav {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .footer-list a {
+    padding: 0;
+  }
+
+  .footer-list {
+    margin-top: 32px;
+  }
+
+  .footer__inner {
+    padding: 24px;
+  }
+
+  .contacts__title {
+    gap: 8px;
+  }
+
+  .btn {
+    gap: 8px;
+    padding: 12px 20px;
+  }
+
+  .contacts__btn {
+    flex: 1;
+  }
+
+  .burger .header-nav {
+    margin-top: 48px;
+  }
+
+  .burger__inner {
+    padding-top: 32px;
+  }
+
+  .burger .header-nav {
+    gap: 20px;
+  }
+
+  .header__inner {
+    padding: 12px 0;
+    margin: 20px 0;
+  }
+
+  .logo {
+    width: 110px;
+  }
+
+  .about-us-row {
+    border: none !important;
+    padding: 0;
+    gap: 0;
+  }
+
+  .about-us-row .about-us-row__item {
+    border-top: 1px solid var(--grey-color);
+    padding: 10px 0;
+  }
+
+  .gallery__inner {
+    gap: 12px;
+  }
+
+  .gallery__item {
+    aspect-ratio: 1;
+  }
+
+  .gallery__row {
+    gap: 12px;
+  }
+
+  .gallery__row:nth-child(2) {
+    flex-direction: column;
+  }
+}
